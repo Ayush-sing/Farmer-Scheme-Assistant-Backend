@@ -22,7 +22,7 @@ def analyze_intent(user_message: str) -> dict:
     prompt = INTENT_ANALYSIS_PROMPT + user_message
 
     response = client.chat.completions.create(
-        model="llama-3.1-8b-instant",
+        model=LLM_MODEL_NAME,
         messages=[
             {"role": "user", "content": prompt}
         ],
